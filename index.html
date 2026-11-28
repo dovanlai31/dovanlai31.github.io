@@ -4,20 +4,50 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LHSoft Games</title>
+<meta name="description" content="LHSoft - small, friendly mobile games and apps.">
 <style>
-  body { font-family: system-ui, sans-serif; background: #f4f7fb; color: #1d2433; margin: 0; padding: 40px 16px; }
-  main { max-width: 640px; margin: 0 auto; }
-  a { color: #2563eb; }
+  :root { --bg: #f4f7fb; --card: #fff; --ink: #1d2433; --muted: #5b6475; --link: #2563eb; --line: #e3e8f0; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #11151d; --card: #1a202b; --ink: #e8ecf3; --muted: #9aa4b5; --link: #7aa7ff; --line: #2a3242; } }
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: var(--bg); color: var(--ink); margin: 0; padding: 40px 16px; }
+  main { max-width: 680px; margin: 0 auto; }
+  h1 { margin: 0 0 4px; font-size: 2rem; }
+  .tag { color: var(--muted); margin: 0 0 28px; }
+  h2 { font-size: 1.05rem; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; margin: 28px 0 10px; }
+  ul { list-style: none; padding: 0; margin: 0; background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+  li { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 14px 18px; border-top: 1px solid var(--line); }
+  li:first-child { border-top: 0; }
+  li span { font-weight: 600; }
+  a { color: var(--link); text-decoration: none; white-space: nowrap; }
+  a:hover { text-decoration: underline; }
+  footer { margin-top: 32px; color: var(--muted); }
 </style>
 </head>
 <body>
 <main>
   <h1>LHSoft Games</h1>
-  <p>Small, friendly mobile games.</p>
+  <p class="tag">Small, friendly mobile games and apps.</p>
+
+  <h2>Games</h2>
   <ul>
-    <li>Tiny Turbo Racing 3D &mdash; <a href="https://dovanlai31.github.io/hexdefense_privacy/tiny-turbo-racing.html">Privacy Policy</a></li>
+      <li><span>Tiny Turbo Racing 3D</span><a href="https://dovanlai31.github.io/hexdefense_privacy/tiny-turbo-racing.html">Privacy Policy</a></li>
+      <li><span>Cute Robot Merge Battle</span><a href="https://dovanlai31.github.io/hexdefense_privacy/cute-robot-merge-battle.html">Privacy Policy</a></li>
+      <li><span>Dreamy Dash: Kids Run</span><a href="https://dovanlai31.github.io/hexdefense_privacy/dreamy-dash.html">Privacy Policy</a></li>
+      <li><span>Splash Pals</span><a href="https://dovanlai31.github.io/hexdefense_privacy/splash-pals.html">Privacy Policy</a></li>
+      <li><span>Neon Bastion</span><a href="https://dovanlai31.github.io/hexdefense_privacy/neon-bastion.html">Privacy Policy</a></li>
+      <li><span>Chroma Circuit</span><a href="https://dovanlai31.github.io/hexdefense_privacy/chroma-circuit.html">Privacy Policy</a></li>
+      <li><span>Prism Swarm</span><a href="https://dovanlai31.github.io/hexdefense_privacy/prism-swarm.html">Privacy Policy</a></li>
+      <li><span>Prism Rebound</span><a href="https://dovanlai31.github.io/prismrebound-privacy/">Privacy Policy</a></li>
+      <li><span>Tank Riot: Arena Battle</span><a href="https://dovanlai31.github.io/hexdefense_privacy/tank-riot.html">Privacy Policy</a></li>
+      <li><span>Tank Riot: Mini Battle</span><a href="https://dovanlai31.github.io/hexdefense_privacy/tank-riot-mini-battle.html">Privacy Policy</a></li>
   </ul>
-  <p>Contact: <a href="mailto:lhsoft79@gmail.com">lhsoft79@gmail.com</a></p>
+
+  <h2>Apps</h2>
+  <ul>
+      <li><span>MiniStore</span><a href="https://dovanlai31.github.io/hexdefense_privacy/ministore.html">Privacy Policy</a></li>
+      <li><span>CarCost</span><a href="https://dovanlai31.github.io/carcost-privacy/">Privacy Policy</a></li>
+  </ul>
+
+  <footer>Contact: <a href="mailto:lhsoft79@gmail.com">lhsoft79@gmail.com</a></footer>
 </main>
 </body>
 </html>
