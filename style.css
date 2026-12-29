@@ -1,0 +1,72 @@
+/* The colours are those of Crash Master: sky, cannon navy, brass. */
+@font-face { font-family: Paytone; src: url(fonts/paytone.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: BeVietnam; src: url(fonts/bevietnam.woff2) format("woff2"); font-weight: 600; font-display: swap; }
+:root {
+  --sky: #1c5fd0; --sky-deep: #134394; --navy: #14264d; --brass: #ffb822; --brass-edge: #b3690a;
+  --page: #edf4fd; --ink: #14264d; --soft: #4a5a7d; --link: #1a55c0; --line: #cbdcf3;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --page: #0f1a33; --ink: #eef4ff; --soft: #a9b9d8; --link: #8db8ff; --line: #26375f; --sky: #174fae; --sky-deep: #10336f; }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 1rem/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+h1, h2, .logo { font-family: Paytone, system-ui, sans-serif; font-weight: 400; line-height: 1.12; text-wrap: balance; }
+h3, nav, .button, .soon, .links, .stores, .lang, figcaption b { font-family: BeVietnam, system-ui, sans-serif; font-weight: 600; }
+a { color: var(--link); }
+:focus-visible { outline: 3px solid var(--brass); outline-offset: 3px; border-radius: 6px; }
+img { display: block; max-width: 100%; height: auto; }
+
+.bar, .intro, .shots, main, footer { width: min(1120px, 100% - 40px); margin-inline: auto; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.skip { position: absolute; left: 16px; top: -80px; z-index: 2; padding: 10px 16px; background: var(--brass); color: #14264d; border-radius: 0 0 10px 10px; }
+.skip:focus { top: 0; }
+
+/* The screenshots hang over the lower edge of the sky, like the ground of a level. */
+.hero { color: #fff; background: linear-gradient(var(--sky) , var(--sky-deep)) no-repeat; background-size: 100% calc(100% - 110px); }
+.bar { display: flex; justify-content: space-between; align-items: center; padding: 18px 0; }
+.logo { font-size: 1.7rem; }
+.lang { color: #fff; padding: 10px 0; text-underline-offset: 4px; }
+.intro { display: grid; grid-template-columns: 1fr 1.05fr; gap: 24px 48px; align-items: center; padding: 20px 0 44px; }
+h1 { font-size: clamp(2.5rem, 5.6vw, 4.2rem); margin: 0 0 18px; white-space: nowrap; }
+.words p { font-size: 1.18rem; max-width: 30ch; margin: 0 0 28px; }
+.button { display: inline-block; padding: 13px 24px; border-radius: 14px; background: var(--brass); color: #14264d; text-decoration: none; box-shadow: 0 5px 0 var(--brass-edge); }
+.button:hover { filter: brightness(1.06); }
+.button:active { transform: translateY(4px); box-shadow: 0 1px 0 var(--brass-edge); }
+figure { margin: 0; }
+figure img { width: min(100%, 500px); margin: 0 auto; }
+figcaption { margin-top: 14px; text-align: center; }
+figcaption b { font-size: 1.2rem; margin-right: 6px; }
+.line { display: block; margin-top: 4px; }
+.soon { display: inline-block; padding: 2px 10px; border-radius: 8px; background: var(--brass); color: #14264d; font-size: .8rem; vertical-align: 2px; white-space: nowrap; }
+.shots { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.shots img { border-radius: 18px; border: 4px solid #fff; }
+
+nav { display: flex; flex-wrap: wrap; gap: 4px 28px; padding: 40px 0 0; }
+nav a { padding: 10px 0; text-underline-offset: 5px; }
+section { padding-top: 44px; }
+h2 { font-size: clamp(1.6rem, 3.4vw, 2.1rem); margin: 0 0 22px; }
+.games { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 32px 40px; }
+.game { display: grid; grid-template-columns: 96px 1fr; gap: 18px; align-items: start; }
+.game img { border-radius: 22px; }
+.game h3 { margin: 0 0 4px; font-size: 1.12rem; line-height: 1.35; }
+.game p { margin: 0; color: var(--soft); }
+.game .links { margin-top: 4px; font-size: .92rem; display: flex; flex-wrap: wrap; gap: 0 18px; }
+.game .links a { padding: 6px 0; text-underline-offset: 4px; }
+.stores { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px !important; }
+.store { display: inline-block; padding: 7px 14px; border-radius: 10px; background: var(--brass); color: #14264d; text-decoration: none; font-size: .92rem; }
+
+footer { margin-top: 72px; padding: 36px 0 40px; border-top: 2px solid var(--line); display: grid; grid-template-columns: 1fr auto; gap: 20px 40px; align-items: center; }
+footer h2 { font-size: 1.5rem; margin: 0 0 6px; }
+footer p { margin: 0; color: var(--soft); max-width: 52ch; }
+
+@media (max-width: 760px) {
+  .intro { grid-template-columns: 1fr; padding-bottom: 32px; }
+  .shots { gap: 10px; }
+  .shots img { border-width: 3px; border-radius: 12px; }
+  .hero { background-size: 100% calc(100% - 45px); }
+  .games { grid-template-columns: 1fr; gap: 26px; }
+  footer { grid-template-columns: 1fr; justify-items: start; }
+}
+@media (max-width: 380px) { .game { grid-template-columns: 76px 1fr; gap: 14px; } .button { padding-inline: 18px; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
